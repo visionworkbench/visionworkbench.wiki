@@ -6,7 +6,6 @@ h2. Getting Started
 
 * [[Build Instructions]]
 * [[Hello World]] - A very basic example to get you started.
-* [[Release Instructions]] - Instructions for rolling a release.
 
 h2. Tutorials and Documentation
 
