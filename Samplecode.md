@@ -1,4 +1,3 @@
-
 # Sample code snippets
 
 ## Detect a specific hue in an image
@@ -8,16 +7,15 @@ This code snippet demonstrates how Image math and the [http://en.wikipedia.org/w
 Note that this is '''not''' a general solution to this problem.
 It only works for hues that are not near 0 or 1, where hue wraps around.
 
+    ImageView<PixelRGB<double> > rgb_im;  
+    double hue_ref = 0.54;
 
-   ImageView<PixelRGB<double> > rgb_im;  
-   double hue_ref = 0.54;
+    ImageView<PixelHSV<double> > hsv_im = GaussianFilter( input, 1.0 );
 
-   ImageView<PixelHSV<double> > hsv_im = GaussianFilter( input, 1.0 );
+    ImageView<double> hue = ChannelSlice( hsv_im, 0 );
+    ImageView<double> sat = ChannelSlice( hsv_im, 1 );
 
-   ImageView<double> hue = ChannelSlice( hsv_im, 0 );
-   ImageView<double> sat = ChannelSlice( hsv_im, 1 );
-
-   ImageView<double> match_im = ( 1.0 - 20.0*abs(hue-hue_ref) ) * sat*sat;
+    ImageView<double> match_im = ( 1.0 - 20.0*abs(hue-hue_ref) ) * sat*sat;
 
 ***
 
