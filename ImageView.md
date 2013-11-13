@@ -1,4 +1,3 @@
-
 The ImageView class is the standard image object in the Vision Workbench.  An ImageView is called a view because it actually points to a block of bitmap data residing somewhere else in memory, and you can have multiple views of the same data with different properties.  However, it is usually best just to think of an ImageView object as being an image.
 
 The `ImageView` class has one template parameter, the PixelType.  This specifies whether the image is 
