@@ -6,6 +6,7 @@ h2. Getting Started
 
 * [[Build Instructions]]
 * [[Hello World]] - A very basic example to get you started.
+* [[Build Doxygen]] - Create Doxygen documentation.
 
 h2. Tutorials and Documentation
 
