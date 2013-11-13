@@ -15,7 +15,7 @@ h2. Tutorials and Documentation
 * [[ShallowViews]] - Working with shallow image views.
 * [[Warp Tutorial]] - Image warping tutorial.
 * [[TipsTricks]] - Miscellaneous information.
-
+* [[SampleCode]] - Examples of using vision workbench for specific tasks.
 
 h2. Development
 
