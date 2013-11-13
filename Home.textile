@@ -20,6 +20,7 @@ h2. Development
 
 * [[AutoTools]] - Using AutoTools.
 * [[UnitTests]] - Unit test instructions.
+* [[DependencyList]] - List of external dependencies.
 
 h2. User Support
 
