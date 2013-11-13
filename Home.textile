@@ -12,6 +12,7 @@ h2. Tutorials and Documentation
 
 * "The Vision Workbench":http://ti.arc.nasa.gov/m/project/nasa-vision-workbench/VisionWorkbook-2010-01-07.pdf - Start here.
 * [[ImageView]] - Overview of the ImageView class.
+* [[ShallowViews]] - Working with shallow image views.
 * [[Warp Tutorial]] - Image warping tutorial.
 
 
