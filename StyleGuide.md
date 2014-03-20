@@ -7,8 +7,5 @@ Classes | CapitalNames
 Functions | lower_case
 
 
-brackets {
-  go;
-  like;
-  this;
-}
+bracket style {  
+}  
