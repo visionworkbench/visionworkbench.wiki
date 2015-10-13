@@ -23,17 +23,3 @@ h2. Development
 * [[UnitTests]] - Unit test instructions.
 * [[DependencyList]] - List of external dependencies.
 * [[StyleGuide]] - Programming style guidelines.
-
-h2. User Support
-
-All bugs, feature requests, and general discussion should be sent to the Vision Workbench user mailing list:
-
-* vision-workbench [at] lists [dot] nasa [dot] gov
-
-To subscribe to this list, send an empty email message with the subject 'subscribe' (without the quotes) to:
-
-* vision-workbench-request [at] lists [dot] nasa [dot] gov
-
-To contact the lead developers and project manager directly, send mail to:
-
-* vision-workbench-owner [at] lists [dot] nasa [dot] gov
