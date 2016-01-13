@@ -4,11 +4,11 @@ When you need to implement a new image processing function using Vision Workbenc
 
 ## A new image view.
 Derive a new image view from ImageViewBase.  For an example, see the CorrelationView class in Stereo/DisparityMap.h.
-### Pros:
+### Pros: ##
 - Offers the most control over what is going on.
 - Many examples of this method is StereoPipeline.
 - May be the easiest to get to compile.  
-### Cons:
+### Cons: ##
 - Requires you to rewrite a lot of boilerplate code from the ImageView class.
 - Takes up many lines of code.
 - Tends to discourage code re-use.
