@@ -7,7 +7,7 @@ When you need to implement a new image processing function using Vision Workbenc
 
 **Pros:**
 - Offers the most control over what is going on.
-- Many examples of this method is StereoPipeline.
+- Many examples of this method in StereoPipeline.
 - May be the easiest to get to compile.
 
 **Cons:**
@@ -36,3 +36,15 @@ When you need to implement a new image processing function using Vision Workbenc
 **Cons:**
 - Only works for per-pixel operations, so no spatial operations.
 - The image view is const, so this is only for modifying the functor object.  Not sure why the image needs to be const.
+
+## Use a PerPixelAccessorView class
+**How:** ????.
+
+**Pros:**
+- ????.
+
+**Cons:**
+- ????.
+
+## Find an existing function
+**How:** There is a ton of code in Vision Workbench, maybe what you want is already there somewhere?
