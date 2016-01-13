@@ -3,7 +3,7 @@
 When you need to implement a new image processing function using Vision Workbench there are a number of ways to go about it.  Unfortunately it is very difficult to tell what the best method is.  Here is a list of potential approaches you should consider:
 
 ## A new image view.
-Derive a new image view from ImageViewBase.  For an example, see the CorrelationView class in Stereo/DisparityMap.h.
+Derive a new image view from ImageViewBase.  For an example, see the CorrelationView class in Stereo/DisparityMap.h.  
 **Pros:**
 - Offers the most control over what is going on.
 - Many examples of this method is StereoPipeline.
