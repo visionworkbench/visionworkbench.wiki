@@ -7,7 +7,7 @@ Derive a new image view from ImageViewBase.  For an example, see the Correlation
 ### Pros:
 - Offers the most control over what is going on.
 - Many examples of this method is StereoPipeline.
-- May be the easiest to get to compile.
+- May be the easiest to get to compile.  
 ### Cons:
 - Requires you to rewrite a lot of boilerplate code from the ImageView class.
 - Takes up many lines of code.
