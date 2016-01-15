@@ -5,6 +5,11 @@ Feel free to add small nuggets of wisdom to this page.
 
 ***
 
+### Getting past "::operator()(....) has not been implemented" problems.
+
+Sometimes when trying to process data you will run into this error.  Generally that function was not implemented because it is not efficient to process that view type on an individual pixel basis, so the rasterize functions must be used directly.  One way to get around this (if the view is small enough to fit in memory) is to introduce a new ImageView object to store the output of the offending view, and then pass that ImageView object to the rest of the processing chain.
+***
+
 ### Using SelectPlane() and SelectChannel() on the left hand side of the equals sign. 
 
 `SelectPlane()` and `SelectChannel` can be used to isolate and operate on one channel or plane of an image.  This expression can even appear an the left side of the equals sign in an expression:
