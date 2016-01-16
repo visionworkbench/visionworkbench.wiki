@@ -9,12 +9,13 @@ When you need to implement a new image processing function using Vision Workbenc
 - Offers the most control over what is going on.
 - Many examples of this method in StereoPipeline.
 - May be the easiest to get to compile.
+- Works with the commonly used vw:block_write_image function
 
 **Cons:**
 - Requires you to rewrite a lot of boilerplate code from the ImageView class.
+- If you don't implement the () function, the class cannot be used with for_each_pixel, the PerPixelView class, or vw::write_image().
 - Takes up many lines of code.
-- Tends to discourage code re-use.
-- Maybe is not as efficient as other methods??
+- More difficult to re-use parts of the code.
 
 
 ## Use a PerPixelView class
@@ -26,6 +27,7 @@ When you need to implement a new image processing function using Vision Workbenc
 
 **Cons:**
 - Only works for per-pixel operations, so no spatial operations.
+
 
 ## Use the for_each_pixel function
 **How:** Make a new functor that is used as the second argument to the for_each_pixel function in Image/ImageViewBase.h.  The functor's operator() function will be called on each pixel of the input image.
